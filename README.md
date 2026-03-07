@@ -1,0 +1,2 @@
+# a783e535-1e7e-4e61-9180-250704d24918-hero-1
+Hero section variant 1 for a783e535-1e7e-4e61-9180-250704d24918
